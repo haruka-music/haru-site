@@ -3,7 +3,7 @@
 import { redirect } from "next/navigation";
 import { createClient } from "../../lib/supabase/server";
 
-export async function login(formData) {
+export async function login(prevState, formData) {
   const email = formData.get("email");
   const password = formData.get("password");
 
@@ -12,8 +12,9 @@ export async function login(formData) {
   const { error } = await supabase.auth.signInWithPassword({ email, password });
 
   if (error) {
-    // 失敗ならログイン画面、成功ならホームに移動します。
-    redirect("/login?error=1");
+    return {
+      message: "ログインできませんでした。入力内容を確認してください。",
+    };
   }
 
   redirect("/");
