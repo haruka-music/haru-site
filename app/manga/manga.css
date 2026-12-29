@@ -1,0 +1,12 @@
+.manga { max-width: 720px; margin: 0 auto; padding: 24px 16px 48px; text-align: center; }
+.manga > a { display: block; width: max-content; }
+.manga h1 { color: var(--navy); font-size: 26px; margin: 8px 0; }
+.manga h2 { font-size: 17px; margin-bottom: 14px; }
+.manga .page { display: block; width: 100%; height: auto; border-radius: 12px; box-shadow: 0 4px 18px #2f4a6b26; }
+.pager { display: flex; justify-content: center; align-items: center; gap: 18px; margin: 18px 0 28px; }
+.pager .btn { margin: 0; cursor: pointer; font-family: inherit; }
+.pager .btn:disabled { opacity: .4; cursor: default; }
+.thumbs { display: grid; grid-template-columns: repeat(auto-fill, minmax(110px, 1fr)); gap: 12px; }
+.thumbs button { background: #fff; border: 2px solid transparent; border-radius: 10px; padding: 6px; cursor: pointer; font: inherit; font-size: 12px; }
+.thumbs button[aria-current="true"] { border-color: var(--blue); }
+.thumbs img { display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 6px; margin-bottom: 4px; }
