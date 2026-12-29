@@ -19,3 +19,10 @@ export async function login(prevState, formData) {
 
   redirect("/");
 }
+
+// ログアウトの処理
+export async function logout() {
+  const supabase = await createClient();
+  await supabase.auth.signOut();
+  redirect("/login");
+}
