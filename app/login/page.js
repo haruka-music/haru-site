@@ -13,7 +13,10 @@ export default function Login() {
     <main className="login">
       <div className="login-card">
         <div className="login-visual">
-          <img src="/images/hero.jpg" alt="商店街でおつかいをするハル" />
+          <img
+            src="/images/login-welcome.jpg"
+            alt="ハル オフィシャルサイトにようこそ！"
+          />
         </div>
         <form action={formAction}>
           <img src="/images/avatar.jpg" alt="" className="avatar" />
@@ -52,8 +55,8 @@ export default function Login() {
           <button type="submit" className="btn primary" disabled={pending}>
             {pending ? "確認中…" : "ログイン"}
           </button>
-          <Link href="/" className="back">
-            ホームに戻る
+          <Link href="/signup" className="btn signup">
+            新規登録だよ
           </Link>
         </form>
       </div>
