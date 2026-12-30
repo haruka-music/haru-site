@@ -1,15 +1,11 @@
 "use client";
-import { useState } from "react";
+import { useActionState } from "react";
 import Link from "next/link";
+import { signup } from "./actions";
 import "../login/login.css";
 
 export default function Signup() {
-  const [message, setMessage] = useState("");
-
-  function handleSubmit(e) {
-    e.preventDefault(); // 画面の再読み込みを止める
-    setMessage("登録機能は準備中です。");
-  }
+  const [state, formAction, pending] = useActionState(signup, null);
 
   return (
     <main className="login">
@@ -17,7 +13,7 @@ export default function Signup() {
         <div className="login-visual">
           <img src="/images/signup-thanks.jpg" alt="新規登録ありがとう！" />
         </div>
-        <form onSubmit={handleSubmit}>
+        <form action={formAction}>
           <img src="/images/avatar.jpg" alt="" className="avatar" />
           <h1>はじめまして！</h1>
           <p>新規登録</p>
@@ -41,10 +37,10 @@ export default function Signup() {
             required
           />
 
-          {message && <p role="status">{message}</p>}
+          {state?.message && <p role="status">{state.message}</p>}
 
-          <button type="submit" className="btn primary">
-            登録する
+          <button type="submit" className="btn primary" disabled={pending}>
+            {pending ? "送信中…" : "登録する"}
           </button>
           <Link href="/login" className="back">
             ログインはこちら
