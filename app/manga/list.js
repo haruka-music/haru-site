@@ -8,6 +8,21 @@ const comics = [
   { title: "弓矢", src: "/manga/06.jpg" },
   { title: "お馬さんごっこ", src: "/manga/07.jpg" },
   { title: "落書き", src: "/manga/08.jpg" },
+  { title: "おつかい", src: "/manga/09.jpg" },
+  { title: "雪遊び", src: "/manga/10.jpg" },
+  { title: "雪遊び２", src: "/manga/11.jpg" },
+  { title: "飲酒", src: "/manga/12.jpg" },
+  { title: "雨の日", src: "/manga/13.jpg" },
+  { title: "猫と障子", src: "/manga/14.jpg" },
+  { title: "遅刻", src: "/manga/15.jpg" },
+  { title: "忘れ物", src: "/manga/16.jpg" },
+  { title: "夜遊び", src: "/manga/17.jpg" },
+  { title: "キャンプ", src: "/manga/18.jpg" },
+  { title: "喧嘩", src: "/manga/19.jpg" },
+  { title: "公園", src: "/manga/20.jpg" },
+  { title: "つまみ食い", src: "/manga/21.jpg" },
+  { title: "よそ見運転", src: "/manga/22.jpg" },
+  { title: "共犯", src: "/manga/23.jpg" },
 ];
 
 export default comics;
