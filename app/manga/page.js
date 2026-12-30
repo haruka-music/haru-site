@@ -26,21 +26,43 @@ export default function Manga() {
 
   return (
     <main className="manga">
-      <Link href="/" className="btn">← ホームに戻る</Link>
+      <Link href="/" className="btn">
+        ← ホームに戻る
+      </Link>
       <h1>ハルの日常漫画</h1>
-      <h2>第{index + 1}話　{comic.title}</h2>
+      <h2>
+        第{index + 1}話 {comic.title}
+      </h2>
 
       <img className="page" src={comic.src} alt={`${comic.title}の4コマ漫画`} />
 
       <div className="pager">
-        <button className="btn" onClick={() => show(index - 1)} disabled={index === 0}>前の話</button>
-        <span>{index + 1} / {comics.length}</span>
-        <button className="btn primary" onClick={() => show(index + 1)} disabled={index === last}>次の話</button>
+        <button
+          className="btn"
+          onClick={() => show(index - 1)}
+          disabled={index === 0}
+        >
+          前の話
+        </button>
+        <span>
+          {index + 1} / {comics.length}
+        </span>
+        <button
+          className="btn primary"
+          onClick={() => show(index + 1)}
+          disabled={index === last}
+        >
+          次の話
+        </button>
       </div>
 
       <div className="thumbs">
         {comics.map((c, i) => (
-          <button key={c.src} onClick={() => show(i)} aria-current={i === index}>
+          <button
+            key={c.src}
+            onClick={() => show(i)}
+            aria-current={i === index}
+          >
             <img src={c.src} alt="" loading="lazy" />
             {c.title}
           </button>
