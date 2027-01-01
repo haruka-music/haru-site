@@ -63,7 +63,11 @@ export default function Manga() {
             onClick={() => show(i)}
             aria-current={i === index}
           >
-            <img src={c.src} alt="" loading="lazy" />
+            <img
+              src={c.src.replace("/manga/", "/manga/thumbs/")}
+              alt=""
+              loading="lazy"
+            />
             {c.title}
           </button>
         ))}
