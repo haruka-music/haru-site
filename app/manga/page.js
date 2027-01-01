@@ -91,7 +91,7 @@ export default function Manga() {
             aria-current={start + i === index}
           >
             <img
-              src={c.src.replace("/manga/", "/manga/thumbs/")}
+              src={c.src.replace(/([^/]+)$/, "thumbs/$1")}
               alt=""
               loading="lazy"
             />
