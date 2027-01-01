@@ -50,6 +50,15 @@ const comics = [
   { title: "ヨーヨー2", src: "/manga/vol-01/48.webp" },
   { title: "ヨーヨー３", src: "/manga/vol-01/49.webp" },
   { title: "50話記念", src: "/manga/vol-01/50.webp" },
+  { title: "新年挨拶", src: "/manga/vol-02/51.webp" },
+  { title: "お正月", src: "/manga/vol-02/52.webp" },
+  { title: "おみくじ", src: "/manga/vol-02/53.webp" },
+  { title: "大当り！？", src: "/manga/vol-02/54.webp" },
+  { title: "絵の具でうっかり", src: "/manga/vol-02/55.webp" },
+  { title: "絵の具でうっかり2", src: "/manga/vol-02/56.webp" },
+  { title: "絵の具でうっかり3", src: "/manga/vol-02/57.webp" },
+  { title: "花火と影", src: "/manga/vol-02/58.webp" },
+  { title: "花火と影2", src: "/manga/vol-02/59.webp" },
 ];
 
 export default comics;
