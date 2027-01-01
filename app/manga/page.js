@@ -4,17 +4,22 @@ import Link from "next/link";
 import comics from "./list";
 import "./manga.css";
 
+const SIZE = 50; // 1つの弾に入れる話数
+const NUMBERS = ["一", "二", "三", "四", "五", "六", "七", "八", "九", "十"];
+
 export default function Manga() {
   const [index, setIndex] = useState(0);
   const comic = comics[index];
   const last = comics.length - 1;
+  const volume = Math.floor(index / SIZE); // 今の弾（0が第一弾）
+  const start = volume * SIZE;
+  const volumeCount = Math.ceil(comics.length / SIZE);
 
   function show(i) {
     setIndex(Math.min(Math.max(i, 0), last));
     window.scrollTo({ top: 0 });
   }
 
-  // 左右の矢印キーでも移動できる
   useEffect(() => {
     function onKey(e) {
       if (e.key === "ArrowLeft") setIndex((i) => Math.max(i - 1, 0));
@@ -30,10 +35,22 @@ export default function Manga() {
         ← ホームに戻る
       </Link>
       <h1>ハルの日常漫画</h1>
+
+      <div className="volumes">
+        {Array.from({ length: volumeCount }, (_, v) => (
+          <button
+            key={v}
+            className={v === volume ? "btn primary" : "btn"}
+            onClick={() => show(v * SIZE)}
+          >
+            第{NUMBERS[v] ?? v + 1}弾 {v * SIZE + 1}話〜{(v + 1) * SIZE}話
+          </button>
+        ))}
+      </div>
+
       <h2>
         第{index + 1}話 {comic.title}
       </h2>
-
       <img className="page" src={comic.src} alt={`${comic.title}の4コマ漫画`} />
 
       <div className="pager">
@@ -57,11 +74,11 @@ export default function Manga() {
       </div>
 
       <div className="thumbs">
-        {comics.map((c, i) => (
+        {comics.slice(start, start + SIZE).map((c, i) => (
           <button
             key={c.src}
-            onClick={() => show(i)}
-            aria-current={i === index}
+            onClick={() => show(start + i)}
+            aria-current={start + i === index}
           >
             <img
               src={c.src.replace("/manga/", "/manga/thumbs/")}
