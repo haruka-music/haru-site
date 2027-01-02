@@ -24,7 +24,7 @@ export default function Sidebar() {
         >
           <Menu />
         </button>
-        <img src="/images/avatar.jpg" alt="" className="avatar" />
+        <img src="/images/logo.png" alt="" className="avatar" />
         <p className="label">
           <b>ハル</b>オフィシャルサイト
         </p>

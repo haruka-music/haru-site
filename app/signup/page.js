@@ -14,7 +14,7 @@ export default function Signup() {
           <img src="/images/signup-thanks.jpg" alt="新規登録ありがとう！" />
         </div>
         <form action={formAction}>
-          <img src="/images/avatar.jpg" alt="" className="avatar" />
+          <img src="/images/logo.png" alt="" className="avatar" />
           <h1>はじめまして！</h1>
           <p>新規登録</p>
 
