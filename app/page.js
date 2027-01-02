@@ -1,14 +1,10 @@
 import { Search, Bell, ShoppingBag, Share2, ChevronRight, PawPrint } from "lucide-react";
 import Sidebar from "../components/Sidebar";
+import FeaturedProducts from "../components/FeaturedProducts";
 
 const news = [
   { date: "2026.12.29", title: "「ハルのおつかいグッズ」新作登場！" },
   { date: "2026.12.25", title: "冬のミニ漫画＆おまけイラスト公開中！" },
-];
-const products = [
-  { img: "plush", name: "ハル ぬいぐるみ" },
-  { img: "stand", name: "アクリルスタンド" },
-  { img: "tote", name: "おつかい トートバッグ" },
 ];
 // href は実際のURLに差し替えてください
 const sns = [
@@ -38,7 +34,7 @@ export default function Page() {
             <h2>ようこそ！<br />ハルのホームページへ</h2>
             <p>今日もおつかい、がんばるぞー！</p>
             <a href="/manga" className="btn primary">ハルの日常漫画を見る</a>
-            <a href="#products" className="btn">グッズをチェック</a>
+            <a href="/shop" className="btn">グッズをチェック</a>
           </div>
         </section>
 
@@ -58,14 +54,7 @@ export default function Page() {
 
           <section className="card" id="products">
             <h3><ShoppingBag size={20} />おすすめ商品 (Featured Products)</h3>
-            <div className="products">
-              {products.map((p) => (
-                <figure key={p.img}>
-                  <img src={`/images/${p.img}.jpg`} alt={p.name} />
-                  <figcaption>{p.name}</figcaption>
-                </figure>
-              ))}
-            </div>
+            <FeaturedProducts />
           </section>
 
           <section className="card wide" id="sns">
