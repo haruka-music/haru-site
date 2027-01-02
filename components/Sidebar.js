@@ -5,7 +5,7 @@ import { logout } from "../app/login/actions";
 
 const items = [
   { href: "#top", label: "ホーム", Icon: Home },
-  { href: "#products", label: "商品一覧", Icon: ShoppingBag },
+  { href: "/shop", label: "商品一覧", Icon: ShoppingBag },
   { href: "#sns", label: "SNSリンク", Icon: Share2 },
   { href: "#news", label: "お知らせ", Icon: Bell },
 ];
