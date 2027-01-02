@@ -29,7 +29,7 @@ export default function Page() {
             <Search size={18} />
             <input type="search" placeholder="サイト内検索" aria-label="サイト内検索" />
           </label>
-          <img src="/images/avatar.jpg" alt="マイページ" className="avatar" />
+          <img src="/images/logo.png" alt="マイページ" className="avatar" />
         </header>
 
         <section className="hero">

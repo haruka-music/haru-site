@@ -19,7 +19,7 @@ export default function Login() {
           />
         </div>
         <form action={formAction}>
-          <img src="/images/avatar.jpg" alt="" className="avatar" />
+          <img src="/images/logo.png" alt="" className="avatar" />
           <h1>おかえりなさい！</h1>
           <p>ハル オフィシャルサイトにログイン</p>
 
