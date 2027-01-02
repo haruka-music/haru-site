@@ -13,7 +13,7 @@ export default function Manga() {
   const last = comics.length - 1;
   const volume = Math.floor(index / SIZE);
   const start = volume * SIZE;
-  const volumeCount = Math.max(2, Math.ceil(comics.length / SIZE));
+  const volumeCount = Math.max(4, Math.ceil(comics.length / SIZE));
 
   function show(i) {
     setIndex(Math.min(Math.max(i, 0), last));
@@ -48,7 +48,7 @@ export default function Manga() {
               disabled={empty}
               aria-current={v === volume}
             >
-              {v < 2 && <img src={`/images/folder-${v + 1}.webp`} alt="" />}
+              {v < 4 && <img src={`/images/folder-${v + 1}.webp`} alt="" />}
               <span>
                 {label}
                 {empty && "（準備中）"}
